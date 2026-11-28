@@ -4,6 +4,7 @@ using UnityEngine;
 public class FuseBoxInteractionManager : MonoBehaviour
 {
     public Animator doorAnimator;
+    public GameObject fuseSparks;
 
     public FuseBoxInteract fuseBoxInteract;
     public Collider fuseBoxInteractCollider;
@@ -57,6 +58,9 @@ public class FuseBoxInteractionManager : MonoBehaviour
         if (AllStepsComplete)
         {
             doorAnimator.SetTrigger("openDoor");
+
+            //Enable sparks when the fuse box opens
+            fuseSparks.SetActive(true);
 
             fuseBoxInteract.enabled = true;
             fuseBoxInteractCollider.enabled = true;

@@ -243,12 +243,12 @@ Material:
     - _ZTestTransparent: 4
     - _ZWrite: 1
     m_Colors:
-    - _BaseColor: {r: 0.059520155, g: 0.6981132, b: 0, a: 1}
-    - _Color: {r: 0.059520133, g: 0.6981132, b: 0, a: 1}
+    - _BaseColor: {r: 0.059520133, g: 0, b: 0, a: 1}
+    - _Color: {r: 0.05952011, g: 0, b: 0, a: 1}
     - _DiffusionProfileAsset: {r: 0, g: 0, b: 0, a: 0}
     - _DoubleSidedConstants: {r: 1, g: 1, b: -1, a: 0}
     - _EmissionColor: {r: 1, g: 1, b: 1, a: 1}
-    - _EmissiveColor: {r: 0.0047769533, g: 0.44520125, b: 0, a: 1}
+    - _EmissiveColor: {r: 0.0011942383, g: 0.11130031, b: 0, a: 1}
     - _EmissiveColorLDR: {r: 0, g: 0, b: 0, a: 1}
     - _InvPrimScale: {r: 1, g: 1, b: 0, a: 0}
     - _IridescenceThicknessRemap: {r: 0, g: 1, b: 0, a: 0}

@@ -17,6 +17,9 @@ public class FuseBoxInteract : MonoBehaviour
     public FusePickup fusePickup;
     public GameObject installedFuse;
 
+    // Sparking effect while the fuse is missing
+    public GameObject fuseSparks;
+
     // Indoor lever
     public Animator indoorLeverAnimator;
 
@@ -36,7 +39,7 @@ public class FuseBoxInteract : MonoBehaviour
 
         //Hide the internal fuse until it is installed
         installedFuse.SetActive(false);
-
+        fuseSparks.SetActive(false);
         fuseBoxCanvas.SetActive(false);
     }
 
@@ -135,6 +138,7 @@ public class FuseBoxInteract : MonoBehaviour
 
         //Show the fuse inside the fuse box
         installedFuse.SetActive(true);
+        fuseSparks.SetActive(false);
 
         fuseInstalled = true;
     }
