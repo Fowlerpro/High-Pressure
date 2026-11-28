@@ -5,9 +5,18 @@ public class FuseBoxInteractionManager : MonoBehaviour
 {
     public Animator doorAnimator;
 
+    public FuseBoxInteract fuseBoxInteract;
+    public Collider fuseBoxInteractCollider;
+
     public bool leftClampOpened = false;
     public bool rightClampOpened = false;
     public bool bottomLeverOpened = false;
+
+    public void Start()
+    {
+        fuseBoxInteract.enabled = false;
+        fuseBoxInteractCollider.enabled = false;
+    }
 
     public bool BothClampsOpened
     {
@@ -48,6 +57,9 @@ public class FuseBoxInteractionManager : MonoBehaviour
         if (AllStepsComplete)
         {
             doorAnimator.SetTrigger("openDoor");
+
+            fuseBoxInteract.enabled = true;
+            fuseBoxInteractCollider.enabled = true;
         }
     }
 }
