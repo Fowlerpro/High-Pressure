@@ -11,12 +11,22 @@ public class FuseBoxInteract : MonoBehaviour
 
     public GameObject fuseBoxCanvas;
 
+    public TerminalInteract thirdTerminal;
+
     // Fuse references
     public FusePickup fusePickup;
     public GameObject installedFuse;
 
+    // Indoor lever
+    public Animator indoorLeverAnimator;
+
+    private bool leverActivated = false;
+
     private bool usingFuseBox = false;
     private bool fuseInstalled = false;
+
+    // Power restoration
+    public GameObject electricityVFX;
 
     private int openedFrame;
 
@@ -127,25 +137,36 @@ public class FuseBoxInteract : MonoBehaviour
         installedFuse.SetActive(true);
 
         fuseInstalled = true;
-
-        Debug.Log("Replacement fuse installed!");
     }
 
     //Called by the Lever Unity Button or controller
     public void ActivateLever()
     {
-        if (!usingFuseBox)
+        if (!usingFuseBox || leverActivated)
         {
             return;
         }
 
+        //Play the jammed animation if no fuse is installed
         if (!fuseInstalled)
         {
-            Debug.Log("The lever is jammed! A fuse is missing.");
+            indoorLeverAnimator.SetTrigger("Jammed");
             return;
         }
 
-        Debug.Log("Fuse installed! Lever can now activate.");
+        //Play the activation animation if the fuse is installed
+        indoorLeverAnimator.SetTrigger("Activate");
+        leverActivated = true;
+    }
+
+    //Called when the indoor lever activation animation finishes
+    public void RestorePower()
+    {
+        //Activate the electricity effect
+        electricityVFX.SetActive(true);
+
+        //Restore power to the third terminal
+        thirdTerminal.RestorePower();
     }
 
     // Reference for when Jit gets yo ass

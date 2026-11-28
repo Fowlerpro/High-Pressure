@@ -10,14 +10,27 @@ public class TerminalInteract : MonoBehaviour
 
     public MonoBehaviour playerMovement;
     public GameObject begonUnityButtons;
+    public GameObject terminalCanvas;
 
     public TerminalInterface terminalInterface;
 
+    //Check this only for terminals that require power
+    public bool requiresPower = false;
+
     private bool usingTerminal = false;
+    private bool hasPower = true;
 
     void Start()
     {
         TerminalCamera.enabled = false;
+
+        //Terminals that require power start without it
+        hasPower = !requiresPower;
+
+        if (terminalCanvas != null)
+        {
+            terminalCanvas.SetActive(hasPower);
+        }
 
         begonUnityButtons.SetActive(false);
 
@@ -56,13 +69,37 @@ public class TerminalInteract : MonoBehaviour
             playerMovement.enabled = false;
         }
 
-        begonUnityButtons.SetActive(true);
+        //Only show the computer UI if the terminal has power
+        begonUnityButtons.SetActive(hasPower);
 
-        terminalInterface.SetInputEnabled(true);
+        if (terminalCanvas != null)
+        {
+            terminalCanvas.SetActive(hasPower);
+        }
+
+        terminalInterface.SetInputEnabled(hasPower);
 
         Cursor.lockState = CursorLockMode.None;
         Cursor.visible = true;
         MouseLook.CanMove = false;
+    }
+
+    //Called by the fuse box when power is restored
+    public void RestorePower()
+    {
+        hasPower = true;
+
+        //If the player is already using this terminal, enable its UI immediately
+        if (usingTerminal)
+        {
+            begonUnityButtons.SetActive(true);
+            terminalInterface.SetInputEnabled(true);
+
+            if (terminalCanvas != null)
+            {
+                terminalCanvas.SetActive(true);
+            }
+        }
     }
 
     void CloseTerminal()
