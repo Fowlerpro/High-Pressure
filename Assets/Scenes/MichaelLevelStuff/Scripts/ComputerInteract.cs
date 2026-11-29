@@ -13,6 +13,8 @@ public class ComputerInteract : MonoBehaviour
 
     private bool usingComputer = false;
 
+    public ControlsManager controlsManager;
+
     public bool IsUsingComputer
     {
         get { return usingComputer; }
@@ -39,6 +41,7 @@ public class ComputerInteract : MonoBehaviour
              Gamepad.current.buttonNorth.wasPressedThisFrame))
         {
             usingComputer = false;
+            controlsManager.SetInteraction(ControlsManager.InteractionType.Normal);
 
             EventSystem.current?.SetSelectedGameObject(null);
 
@@ -64,6 +67,7 @@ public class ComputerInteract : MonoBehaviour
         }
 
         usingComputer = true;
+        controlsManager.SetInteraction(ControlsManager.InteractionType.Computer);
 
         pcPOV.gameObject.SetActive(true);
         mouseCanvas.SetActive(true);
@@ -81,6 +85,7 @@ public class ComputerInteract : MonoBehaviour
         if (usingComputer)
         {
             usingComputer = false;
+            controlsManager.SetInteraction(ControlsManager.InteractionType.Normal);
 
             EventSystem.current?.SetSelectedGameObject(null);
 

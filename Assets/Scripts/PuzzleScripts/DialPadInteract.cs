@@ -11,17 +11,23 @@ public class DialPadInteract : MonoBehaviour
 
     public MonoBehaviour playerMovement;
 
+    public GameObject dialpadUI;
+
     public DialPadInterface DialPadInterface;
 
     public Button firstButton;
 
     private bool usingDialpad = false;
 
+    public ControlsManager controlsManager;
+
     void Start()
     {
         dialpadCamera.enabled = false;
 
         DialPadInterface.SetInputEnabled(false);
+
+        dialpadUI.SetActive(false);
     }
 
     void Update()
@@ -50,8 +56,11 @@ public class DialPadInteract : MonoBehaviour
     void OpenKeypad()
     {
         usingDialpad = true;
+        controlsManager.SetInteraction(ControlsManager.InteractionType.DialPad);
 
         DialPadInterface.SetInputEnabled(true);
+
+        dialpadUI.SetActive(true);
 
         EventSystem.current.SetSelectedGameObject(firstButton.gameObject);
 
@@ -72,8 +81,11 @@ public class DialPadInteract : MonoBehaviour
     void CloseKeypad()
     {
         usingDialpad = false;
+        controlsManager.SetInteraction(ControlsManager.InteractionType.Normal);
 
         DialPadInterface.SetInputEnabled(false);
+
+        dialpadUI.SetActive(false);
 
         EventSystem.current.SetSelectedGameObject(null);
 

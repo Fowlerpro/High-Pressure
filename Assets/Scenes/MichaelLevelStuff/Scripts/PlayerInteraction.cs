@@ -50,14 +50,16 @@ public class PlayerInteraction : MonoBehaviour
         }
 
         // Interact with the object
-        if (currentInteractable != null && Input.GetMouseButtonDown(0) || Gamepad.current != null &&
-             Gamepad.current.buttonWest.wasPressedThisFrame)
+        if (currentInteractable != null &&
+            (Input.GetMouseButtonDown(0) ||
+            (Gamepad.current != null && Gamepad.current.buttonWest.wasPressedThisFrame)))
         {
             currentInteractable.SendMessage("Interact");
 
-            //For stall door specifically
+            //For specifc stuff that dont enter an interaction "mode"
             if (!currentInteractable.GetComponent<StallDoorInteract>() &&
-                !currentInteractable.GetComponent<FusePickup>())
+                !currentInteractable.GetComponent<FusePickup>() &&
+                !currentInteractable.GetComponent<FuseBoxStepInteract>())
             {
                 isInteracting = true;
                 reticle.gameObject.SetActive(false);
