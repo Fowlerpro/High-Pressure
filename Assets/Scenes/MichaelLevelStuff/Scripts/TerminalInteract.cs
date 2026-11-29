@@ -20,6 +20,8 @@ public class TerminalInteract : MonoBehaviour
     private bool usingTerminal = false;
     private bool hasPower = true;
 
+    public ControlsManager controlsManager;
+
     void Start()
     {
         TerminalCamera.enabled = false;
@@ -60,6 +62,7 @@ public class TerminalInteract : MonoBehaviour
     void OpenTerminal()
     {
         usingTerminal = true;
+        controlsManager.SetInteraction(ControlsManager.InteractionType.Terminal);
 
         playerCamera.enabled = false;
         TerminalCamera.enabled = true;
@@ -105,6 +108,7 @@ public class TerminalInteract : MonoBehaviour
     void CloseTerminal()
     {
         usingTerminal = false;
+        controlsManager.SetInteraction(ControlsManager.InteractionType.Normal);
 
         terminalInterface.SetInputEnabled(false);
 

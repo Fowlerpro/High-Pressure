@@ -19,6 +19,8 @@ public class DialPadInteract : MonoBehaviour
 
     private bool usingDialpad = false;
 
+    public ControlsManager controlsManager;
+
     void Start()
     {
         dialpadCamera.enabled = false;
@@ -54,6 +56,7 @@ public class DialPadInteract : MonoBehaviour
     void OpenKeypad()
     {
         usingDialpad = true;
+        controlsManager.SetInteraction(ControlsManager.InteractionType.DialPad);
 
         DialPadInterface.SetInputEnabled(true);
 
@@ -78,6 +81,7 @@ public class DialPadInteract : MonoBehaviour
     void CloseKeypad()
     {
         usingDialpad = false;
+        controlsManager.SetInteraction(ControlsManager.InteractionType.Normal);
 
         DialPadInterface.SetInputEnabled(false);
 

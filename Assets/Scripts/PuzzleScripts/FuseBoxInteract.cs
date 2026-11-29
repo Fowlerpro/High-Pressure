@@ -33,6 +33,8 @@ public class FuseBoxInteract : MonoBehaviour
 
     private int openedFrame;
 
+    public ControlsManager controlsManager;
+
     void Start()
     {
         FuseBoxCamera.enabled = false;
@@ -87,6 +89,7 @@ public class FuseBoxInteract : MonoBehaviour
     void OpenFuseBox()
     {
         usingFuseBox = true;
+        controlsManager.SetInteraction(ControlsManager.InteractionType.Fusebox);
         openedFrame = Time.frameCount;
 
         playerCamera.enabled = false;
@@ -107,6 +110,7 @@ public class FuseBoxInteract : MonoBehaviour
     void CloseFuseBox()
     {
         usingFuseBox = false;
+        controlsManager.SetInteraction(ControlsManager.InteractionType.Normal);
 
         FindAnyObjectByType<PlayerInteraction>().EndInteraction();
 
