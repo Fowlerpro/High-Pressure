@@ -16804,7 +16804,7 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 9.999999, y: 2.2204459e-16, z: 9.999999}
+  m_Size: {x: 9.999999, y: 7, z: 9.999999}
   m_Center: {x: 0, y: 0, z: 0}
 --- !u!64 &211694476
 MeshCollider:
@@ -56610,7 +56610,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!4 &728275045
 Transform:
   m_ObjectHideFlags: 0
@@ -79313,7 +79313,7 @@ Transform:
   m_GameObject: {fileID: 991082827}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -2.1070309, y: -1.6024463, z: 26.522778}
+  m_LocalPosition: {x: -2.1070309, y: -1.6024463, z: 24.918}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -106795,7 +106795,7 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 9.999999, y: 2.2204459e-16, z: 9.999999}
+  m_Size: {x: 9.999999, y: 7, z: 9.999999}
   m_Center: {x: 0, y: 0, z: 0}
 --- !u!64 &1339590558
 MeshCollider:
@@ -118577,6 +118577,7 @@ GameObject:
   - component: {fileID: 1481168274}
   - component: {fileID: 1481168273}
   - component: {fileID: 1481168279}
+  - component: {fileID: 1481168280}
   m_Layer: 0
   m_Name: EnemyLevel2
   m_TagString: Enemy
@@ -118754,6 +118755,27 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
+--- !u!135 &1481168280
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1481168272}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 2
+  m_Center: {x: 0, y: 0, z: 0}
 --- !u!1 &1481431390
 GameObject:
   m_ObjectHideFlags: 0
@@ -122902,7 +122924,7 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 9.999999, y: 2.2204459e-16, z: 9.999999}
+  m_Size: {x: 9.999999, y: 8, z: 9.999999}
   m_Center: {x: 0, y: 0, z: 0}
 --- !u!64 &1536501619
 MeshCollider:
@@ -126197,7 +126219,7 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 9.999999, y: 2.2204459e-16, z: 9.999999}
+  m_Size: {x: 9.999999, y: 8, z: 9.999999}
   m_Center: {x: 0, y: 0, z: 0}
 --- !u!64 &1594613805
 MeshCollider:
@@ -132099,7 +132121,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &1682809178
 Transform:
   m_ObjectHideFlags: 0
@@ -133083,7 +133105,7 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 9.999999, y: 2.2204459e-16, z: 9.999999}
+  m_Size: {x: 9.999999, y: 8, z: 9.999999}
   m_Center: {x: 0, y: 0, z: 0}
 --- !u!64 &1695427507
 MeshCollider:
@@ -137132,7 +137154,7 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 9.999999, y: 2.2204459e-16, z: 9.999999}
+  m_Size: {x: 9.999999, y: 8, z: 9.999999}
   m_Center: {x: 0, y: 0, z: 0}
 --- !u!64 &1764295497
 MeshCollider:
@@ -144251,6 +144273,7 @@ GameObject:
   - component: {fileID: 1850248168}
   - component: {fileID: 1850248167}
   - component: {fileID: 1850248173}
+  - component: {fileID: 1850248174}
   m_Layer: 0
   m_Name: EnemyLevel1
   m_TagString: Enemy
@@ -144427,6 +144450,27 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
+--- !u!135 &1850248174
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1850248166}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 2
+  m_Center: {x: 0, y: 0, z: 0}
 --- !u!1 &1850787293
 GameObject:
   m_ObjectHideFlags: 0
@@ -161516,7 +161560,7 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 9.999999, y: 2.2204459e-16, z: 9.999999}
+  m_Size: {x: 9.999999, y: 8, z: 9.999999}
   m_Center: {x: 0, y: 0, z: 0}
 --- !u!64 &2055680085
 MeshCollider:
@@ -164572,7 +164616,7 @@ Transform:
   m_GameObject: {fileID: 2092643385}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0.6887463, z: -0, w: 0.7250025}
-  m_LocalPosition: {x: 14.79, y: 1.03, z: -10.1}
+  m_LocalPosition: {x: 14.54, y: 1.03, z: -8.83}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -166766,7 +166810,7 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 9.999999, y: 2.2204459e-16, z: 9.999999}
+  m_Size: {x: 9.999999, y: 7, z: 9.999999}
   m_Center: {x: 0, y: 0, z: 0}
 --- !u!64 &2126693167
 MeshCollider:
