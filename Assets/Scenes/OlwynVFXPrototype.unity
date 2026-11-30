@@ -8790,7 +8790,10 @@ MonoBehaviour:
   TerminalCamera: {fileID: 38194839}
   playerMovement: {fileID: 2092643387}
   begonUnityButtons: {fileID: 0}
+  terminalCanvas: {fileID: 0}
   terminalInterface: {fileID: 0}
+  requiresPower: 0
+  controlsManager: {fileID: 0}
 --- !u!65 &165767356
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -10832,7 +10835,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!4 &187806408
 Transform:
   m_ObjectHideFlags: 0
@@ -12413,7 +12416,10 @@ MonoBehaviour:
   TerminalCamera: {fileID: 601278877}
   playerMovement: {fileID: 2092643387}
   begonUnityButtons: {fileID: 0}
+  terminalCanvas: {fileID: 0}
   terminalInterface: {fileID: 0}
+  requiresPower: 0
+  controlsManager: {fileID: 0}
 --- !u!65 &207913165
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -14707,6 +14713,7 @@ MonoBehaviour:
   mouseCanvas: {fileID: 0}
   scannerScreen: {fileID: 0}
   player: {fileID: 2092643385}
+  controlsManager: {fileID: 0}
 --- !u!4 &234256640 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 1b42c66872a3ab944ba4e8335f75f929, type: 3}
@@ -16685,6 +16692,7 @@ MonoBehaviour:
   mouseCanvas: {fileID: 0}
   scannerScreen: {fileID: 0}
   player: {fileID: 2092643385}
+  controlsManager: {fileID: 0}
 --- !u!1001 &269548315
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -37202,7 +37210,10 @@ MonoBehaviour:
   TerminalCamera: {fileID: 776114121}
   playerMovement: {fileID: 2092643387}
   begonUnityButtons: {fileID: 0}
+  terminalCanvas: {fileID: 0}
   terminalInterface: {fileID: 0}
+  requiresPower: 0
+  controlsManager: {fileID: 0}
 --- !u!1 &541511999
 GameObject:
   m_ObjectHideFlags: 0
@@ -45065,7 +45076,10 @@ MonoBehaviour:
   TerminalCamera: {fileID: 1230022342}
   playerMovement: {fileID: 2092643387}
   begonUnityButtons: {fileID: 0}
+  terminalCanvas: {fileID: 0}
   terminalInterface: {fileID: 0}
+  requiresPower: 0
+  controlsManager: {fileID: 0}
 --- !u!65 &647027800
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -57957,7 +57971,10 @@ MonoBehaviour:
   TerminalCamera: {fileID: 1118540362}
   playerMovement: {fileID: 2092643387}
   begonUnityButtons: {fileID: 0}
+  terminalCanvas: {fileID: 0}
   terminalInterface: {fileID: 0}
+  requiresPower: 0
+  controlsManager: {fileID: 0}
 --- !u!1 &859025224
 GameObject:
   m_ObjectHideFlags: 0
@@ -70820,7 +70837,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!4 &1031890676
 Transform:
   m_ObjectHideFlags: 0
@@ -122398,7 +122415,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!4 &1810154842
 Transform:
   m_ObjectHideFlags: 0
@@ -122446,7 +122463,7 @@ MonoBehaviour:
     invertFade: 0
     distanceFadeStart: 10000
     distanceFadeEnd: 10000
-    textureOffset: {x: 0, y: 0, z: 0}
+    textureOffset: {x: -2.0563915, y: -0, z: -2.4676697}
     falloffMode: 0
     maskMode: 0
     materialMask: {fileID: 0}
@@ -126577,7 +126594,10 @@ MonoBehaviour:
   TerminalCamera: {fileID: 1054639439}
   playerMovement: {fileID: 2092643387}
   begonUnityButtons: {fileID: 0}
+  terminalCanvas: {fileID: 0}
   terminalInterface: {fileID: 0}
+  requiresPower: 0
+  controlsManager: {fileID: 0}
 --- !u!65 &1870172094
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -143503,6 +143523,7 @@ MonoBehaviour:
   mouseCanvas: {fileID: 0}
   scannerScreen: {fileID: 0}
   player: {fileID: 2092643385}
+  controlsManager: {fileID: 0}
 --- !u!1 &2095842021
 GameObject:
   m_ObjectHideFlags: 0

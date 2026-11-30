@@ -4447,6 +4447,7 @@ MonoBehaviour:
   mouseCanvas: {fileID: 0}
   scannerScreen: {fileID: 0}
   player: {fileID: 2092643385}
+  controlsManager: {fileID: 0}
 --- !u!4 &234256640 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 1b42c66872a3ab944ba4e8335f75f929, type: 3}
@@ -11184,7 +11185,10 @@ MonoBehaviour:
   TerminalCamera: {fileID: 776114121}
   playerMovement: {fileID: 2092643387}
   begonUnityButtons: {fileID: 1704449915}
+  terminalCanvas: {fileID: 0}
   terminalInterface: {fileID: 0}
+  requiresPower: 0
+  controlsManager: {fileID: 0}
 --- !u!1001 &545490368
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -30309,6 +30313,75 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1490816756}
   m_CullTransparentMesh: 1
+--- !u!1 &1497033581
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1497033582}
+  - component: {fileID: 1497033583}
+  m_Layer: 0
+  m_Name: Local Volumetric Fog (1)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1497033582
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1497033581}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -66.89, y: 34.2, z: -35.29}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2133831848}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1497033583
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1497033581}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e1fbb15bf92b84f40a1eb030765b5afe, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  parameters:
+    albedo: {r: 0.3301887, g: 0.3301887, b: 0.3301887, a: 1}
+    meanFreePath: 10.75
+    blendingMode: 2
+    priority: 10
+    anisotropy: 0
+    volumeMask: {fileID: 11700000, guid: 5f7faf8ea896c2a46a2517e0c577bffe, type: 3}
+    textureScrollingSpeed: {x: 0.05, y: 0, z: 0.06}
+    textureTiling: {x: 0.06, y: 0, z: 0.04}
+    positiveFade: {x: 0.24429967, y: 0, z: 0.09858513}
+    negativeFade: {x: 0, y: 0, z: 0.21040621}
+    m_EditorUniformFade: 0
+    m_EditorPositiveFade: {x: 0.24429967, y: 0, z: 0.09858513}
+    m_EditorNegativeFade: {x: 0, y: 0, z: 0.21040621}
+    m_EditorAdvancedFade: 1
+    scaleMode: 0
+    size: {x: 30.7, y: 19.9, z: 21.91}
+    invertFade: 0
+    distanceFadeStart: 10000
+    distanceFadeEnd: 10000
+    textureOffset: {x: -25.509624, y: -0, z: -30.611547}
+    falloffMode: 0
+    maskMode: 0
+    materialMask: {fileID: 0}
+  m_Version: 3
 --- !u!1001 &1511697684
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -34796,7 +34869,7 @@ MonoBehaviour:
     invertFade: 0
     distanceFadeStart: 10000
     distanceFadeEnd: 10000
-    textureOffset: {x: -12.61439, y: -0, z: -15.137268}
+    textureOffset: {x: -25.509624, y: -0, z: -30.611547}
     falloffMode: 0
     maskMode: 0
     materialMask: {fileID: 0}
@@ -40315,6 +40388,7 @@ Transform:
   - {fileID: 991972571}
   - {fileID: 965241285}
   - {fileID: 1810154842}
+  - {fileID: 1497033582}
   - {fileID: 187806408}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
