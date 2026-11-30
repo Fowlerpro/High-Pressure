@@ -6,6 +6,7 @@ public class FuseBoxStepInteract : MonoBehaviour
     public FuseBoxInteractionManager fuseBoxManager;
 
     public Animator clampAnimator;
+    public Animator leverAnimator;
 
     // 1 = Left Clamp
     // 2 = Right Clamp
@@ -37,6 +38,10 @@ public class FuseBoxStepInteract : MonoBehaviour
         else if (stepNumber == 2)
         {
             clampAnimator.SetTrigger("openRight");
+        }
+        else if (stepNumber == 3)
+        {
+            leverAnimator.SetTrigger("openLever");
         }
 
         fuseBoxManager.CompleteStep(stepNumber);
