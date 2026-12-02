@@ -27,11 +27,9 @@ public class CustomPlayerMovement : MonoBehaviour
     public float staminaRecharge = 20f;
     public float runThreshold = 35f;
 
-    public Slider staminaBarLeft;
-    public Slider staminaBarRight;
-    public Image leftStaminaFill;
-    public Image rightStaminaFill;
-    public float colorAlpha;
+    public RectTransform exhaustionPanel;
+    public float minPanelScale = 1f;
+    public float maxPanelScale = 2f;
 
 
     bool exhausted = false;
@@ -49,11 +47,6 @@ public class CustomPlayerMovement : MonoBehaviour
         normalPlayerHeight = controller.height;
 
         stamina = maxStamina;
-
-        staminaBarLeft.maxValue = maxStamina;
-        staminaBarLeft.value = stamina;
-        staminaBarRight.maxValue = maxStamina;
-        staminaBarRight.value = stamina;
 
         cameraObject.fieldOfView = normalFOV;
     }
@@ -174,11 +167,11 @@ public class CustomPlayerMovement : MonoBehaviour
             0f,
             maxStamina
         );
+        float staminaPercent = stamina / maxStamina;
 
-        staminaBarLeft.value = stamina;
-        staminaBarRight.value = stamina;
-        StaminaColor();
+        float panelScale = Mathf.Lerp(minPanelScale, maxPanelScale, staminaPercent);
 
+        exhaustionPanel.localScale = Vector3.one * panelScale;
         // Sprint FOV
         if (sprinting)
         {
@@ -260,15 +253,5 @@ public class CustomPlayerMovement : MonoBehaviour
             yVelocity *
             Time.deltaTime
         );
-    }
-    //Stamina Color Function
-    void StaminaColor()
-    {
-        float staminaPercent = Mathf.Clamp01(stamina / runThreshold); ;
-        Color staminaColor = Color.Lerp(Color.red, Color.white, staminaPercent);
-        staminaColor.a = colorAlpha;
-
-        leftStaminaFill.color = staminaColor;
-        rightStaminaFill.color = staminaColor;
     }
 }
