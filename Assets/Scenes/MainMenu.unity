@@ -1420,7 +1420,7 @@ MonoBehaviour:
     invertFade: 0
     distanceFadeStart: 10000
     distanceFadeEnd: 10000
-    textureOffset: {x: -0, y: -0, z: -0}
+    textureOffset: {x: 0, y: 0, z: 0}
     falloffMode: 0
     maskMode: 0
     materialMask: {fileID: 0}
@@ -9029,6 +9029,10 @@ MonoBehaviour:
   file1: {fileID: 934185508}
   file2: {fileID: 934185508}
   scannerButton: {fileID: 0}
+  mouseMessages: {fileID: 934185508}
+  mouseFiles: {fileID: 934185508}
+  mouseLoggedIn: {fileID: 934185508}
+  mouseRestricted: {fileID: 934185508}
 --- !u!114 &1945707710
 MonoBehaviour:
   m_ObjectHideFlags: 0
