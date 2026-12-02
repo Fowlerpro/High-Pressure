@@ -94454,7 +94454,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   style: 0
   minBrightness: 2.05
-  maxBrightness: 2
+  maxBrightness: 40.3
   speed: 5
 --- !u!114 &1202939877
 MonoBehaviour:
