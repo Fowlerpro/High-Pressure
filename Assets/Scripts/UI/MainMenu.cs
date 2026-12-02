@@ -73,6 +73,6 @@ public class MainMenu : MonoBehaviour
         }
 
         canvasGroup.alpha = 0f;
-        SceneManager.LoadScene("Greybox Level");
+        SceneManager.LoadScene("GreyboxScene3");
     }
 }

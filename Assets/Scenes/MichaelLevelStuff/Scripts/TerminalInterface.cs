@@ -19,6 +19,9 @@ public class TerminalInterface : MonoBehaviour
     public DoorController doorControl;
     public Animator terminalAnimator;
 
+    // Lights activated when this terminal is unlocked
+    public GameObject[] lightsToActivate;
+
     // Controls whether terminal inputs are allowed
     private bool inputEnabled = false;
 
@@ -126,6 +129,15 @@ public class TerminalInterface : MonoBehaviour
         {
             ShowFeedback(correctPanel);
             doorControl.OpenDoor();
+
+            //Activate next sections lights
+            foreach (GameObject lightObject in lightsToActivate)
+            {
+                if (lightObject != null)
+                {
+                    lightObject.SetActive(true);
+                }
+            }
         }
         else
         {
