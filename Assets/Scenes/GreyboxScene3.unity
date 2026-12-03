@@ -42449,8 +42449,6 @@ MonoBehaviour:
   doorControl: {fileID: 1338102781}
   terminalAnimator: {fileID: 541308228}
   lightsToActivate:
-  - {fileID: 918102365}
-  - {fileID: 2080561906}
   - {fileID: 186300384}
   - {fileID: 589727809}
   - {fileID: 922267133}
@@ -44643,8 +44641,8 @@ Light:
   m_Enabled: 1
   serializedVersion: 11
   m_Type: 2
-  m_Color: {r: 0.5849056, g: 0, b: 0, a: 1}
-  m_Intensity: 1.1688513
+  m_Color: {r: 0.8113208, g: 0, b: 0, a: 1}
+  m_Intensity: 20.696949
   m_Range: 10
   m_SpotAngle: 30
   m_InnerSpotAngle: 21.80208
@@ -47362,7 +47360,6 @@ MonoBehaviour:
   doorControl: {fileID: 92566018}
   terminalAnimator: {fileID: 589727811}
   lightsToActivate:
-  - {fileID: 1742418871}
   - {fileID: 380448800}
   - {fileID: 1210697221}
   - {fileID: 558644576}
@@ -98488,8 +98485,8 @@ Light:
   m_Enabled: 1
   serializedVersion: 11
   m_Type: 2
-  m_Color: {r: 0.5849056, g: 0, b: 0, a: 1}
-  m_Intensity: 1.1688513
+  m_Color: {r: 0.8113208, g: 0, b: 0, a: 1}
+  m_Intensity: 20.696949
   m_Range: 10
   m_SpotAngle: 30
   m_InnerSpotAngle: 21.80208
@@ -125244,7 +125241,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 16
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &1568111599
 Transform:
   m_ObjectHideFlags: 0
@@ -169224,7 +169221,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &2133831848
 Transform:
   m_ObjectHideFlags: 0
