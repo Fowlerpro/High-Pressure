@@ -42452,6 +42452,8 @@ MonoBehaviour:
   - {fileID: 186300384}
   - {fileID: 589727809}
   - {fileID: 922267133}
+  - {fileID: 918102365}
+  - {fileID: 2080561906}
 --- !u!65 &541308230
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -47366,6 +47368,7 @@ MonoBehaviour:
   - {fileID: 1671149375}
   - {fileID: 403391738}
   - {fileID: 1175811226}
+  - {fileID: 1742418871}
 --- !u!95 &589727811
 Animator:
   serializedVersion: 7
@@ -125241,7 +125244,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 16
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!4 &1568111599
 Transform:
   m_ObjectHideFlags: 0
@@ -169221,7 +169224,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!4 &2133831848
 Transform:
   m_ObjectHideFlags: 0
